@@ -30,6 +30,8 @@ qq-chime 把这件事变简单：需要你确认时响「滴滴滴」，任务�
 
 > **EN** — qq-chime is a tiny POSIX-shell skill that plays a distinct sound when your AI coding agent needs your approval and another when it finishes. Two early-QQ notification sounds are bundled; Codex fires it automatically through the `notify` hook and WorkBuddy calls it from a memory rule. Zero dependencies, no network, no keys.
 
+<a id="why"></a>
+
 ## 😮‍💨 为什么是 qq-chime？ / Why qq-chime?
 
 AI 编程助手最大的隐性成本不是「写错代码」，而是**你不知道它停下了**：
@@ -45,6 +47,8 @@ AI 编程助手最大的隐性成本不是「写错代码」，而是**你不知
 qq-chime 不试图替你做决策，它只保证一件事：**当 AI 需要你或完成了，你的耳朵会先知道。**
 
 ---
+
+<a id="features"></a>
 
 ## ✨ 核心能力 / What it does
 

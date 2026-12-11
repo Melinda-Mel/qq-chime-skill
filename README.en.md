@@ -30,6 +30,8 @@ Both sounds ship with the repo. Pure shell, zero dependencies, no network, no ke
 
 > **TL;DR** — qq-chime is a ~2.5 KB POSIX-shell skill that plays one sound when your AI agent needs approval and a different one when it finishes. Codex triggers it automatically through its `notify` hook; WorkBuddy calls it from a memory rule. Sounds live in `~/.local/share/sounds/` and are selected with plain-text pointer files — switch them with one command, no config edits, no restarts.
 
+<a id="why"></a>
+
 ## 😮‍💨 Why qq-chime?
 
 The hidden cost of an AI coding agent isn't wrong code. It's that **you don't know when it stopped**:
@@ -45,6 +47,8 @@ The hidden cost of an AI coding agent isn't wrong code. It's that **you don't kn
 qq-chime doesn't make decisions for you. It guarantees one thing: **when the agent needs you — or is done — your ears know first.**
 
 ---
+
+<a id="features"></a>
 
 ## ✨ What it does
 
